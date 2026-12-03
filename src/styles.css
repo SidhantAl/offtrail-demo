@@ -9,7 +9,7 @@
 body { margin: 0; background: #1b1d23; font-family: Inter, system-ui, sans-serif; color: #fff; display: flex; justify-content: center; }
 .page { width: 430px; min-height: 100vh; background: var(--bg); position: relative; padding-bottom: 96px; }
 .hero { height: 220px; background: linear-gradient(160deg, #2b2f3a, #4a5062); display: grid; place-items: center; }
-h1 { font-family: Workbench, "Geist Mono", monospace; font-size: 44px; text-align: center; margin: 0; line-height: 0.95; }
+h1 { font-family: Workbench, "Geist Mono", monospace; font-size: 36px; text-align: center; margin: 0; line-height: 1; padding: 0 16px; overflow-wrap: anywhere; }
 .content { padding: 16px; display: grid; gap: 12px; }
 .label { font-family: "Geist Mono", ui-monospace, monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; margin: 0; }
 h3.label { margin-top: 12px; }
